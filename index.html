@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Portfolio cybersécurité" />
+    <title>Portfolio de Amine</title>
+    <link rel="icon" href="assets/utile/photo-512.png" type="image/png" sizes="32x32" />
+    <link rel="icon" href="assets/utile/photo-512.png" type="image/png" sizes="64x64" />
+    <link rel="icon" href="assets/utile/photo-512.png" type="image/png" sizes="192x192" />
+    <link rel="icon" href="assets/utile/photo-512.png" type="image/png" sizes="256x256" />
+    <link rel="icon" href="assets/utile/photo-512.png" type="image/png" sizes="512x512" />
+    <link rel="apple-touch-icon" href="assets/utile/photo-512.png" sizes="180x180" />
+    <link rel="mask-icon" href="assets/utile/photo-512.png" color="#00e5ff" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#home" aria-label="Aller à l'accueil">
+          <span class="brand-emoji" aria-hidden="true">🛡️</span>
+          <span class="brand-text">Mon Portfolio</span>
+        </a>
+
+        <button class="nav-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="Ouvrir le menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+
+        <nav class="site-nav" id="primary-navigation" aria-label="Navigation principale">
+          <ul>
+            <li><a href="#home">Accueil</a></li>
+            <li><a href="#about">À propos</a></li>
+            <li><a href="#languages">Langues</a></li>
+            <li><a href="#projects">Projets</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#internships">Stages</a></li>
+            <li><a href="#cv">CV</a></li>
+            <li><a href="#links">Liens</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Home -->
+      <section id="home" class="section hero">
+        <div class="container hero-inner">
+          <div class="hero-bubble" role="status" aria-live="polite">
+            <p>
+              <span class="wave" aria-hidden="true"></span>
+              Bienvenue sur mon portfolio
+            </p>
+          </div>
+          <img class="hero-avatar" src="assets/utile/emoji.png" alt="Portrait PNG saluant" />
+          <p class="hero-subtitle">Mohamed Amine Hamiti• Etudiant en cybersecurité • Ingénieur </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#projects">Voir mes projets</a>
+            <a class="btn btn-secondary" href="#contact">Me contacter</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="section">
+        <div class="container">
+          <h2 class="section-title">À propos</h2>
+          <div class="about-grid">
+            <p>
+              Passionné par la cybersécurité et les technologies, je poursuis mes études en ingénierie informatique à l’USTHB. J’aime apprendre en pratiquant, que ce soit à travers mes projets, mes certifications ou des expériences concrètes.
+            </p>
+            <ul class="highlights" aria-label="Points clés">
+              <li>Défense (Blue Team), tests d'intrusion (Red Team)</li>
+              <li>SIEM, EDR, pare-feu, scripts d'automatisation</li>
+              <li>Veille sécurité, CTF, labs TryHackMe</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Languages -->
+      <section id="languages" class="section alt">
+        <div class="container">
+          <h2 class="section-title">Langues</h2>
+          <div class="chips">
+            <span class="chip" aria-label="Français niveau courant">Français</span>
+            <span class="chip" aria-label="Anglais niveau professionnel">Anglais</span>
+            <span class="chip">Arabe</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="section">
+        <div class="container">
+          <h2 class="section-title">Projets</h2>
+          <div class="cards" aria-live="polite">
+            <article class="card reveal">
+              <h3>QCM en Python</h3>
+              <p>
+                Application de quiz interactive: authentification utilisateur, catégories de questions,
+                chronomètre par question, suivi d'historique des scores et export CSV des résultats.
+              </p>
+              <div class="card-actions">
+                <a class="btn btn-link" href="https://github.com/aminehmt/QCM" target="_blank" rel="noopener">Repo</a>
+              </div>
+            </article>
+            <article class="card reveal">
+              <h3>Site E‑commerce — GAME MARKET</h3>
+              <p>
+                Boutique en ligne de jeux vidéo (HTML, CSS, JavaScript, PHP) : catalogue, panier,
+                système d'authentification (création de compte / connexion), espace admin pour gérer le stock,
+                et système d'avis sur les produits.
+              </p>
+              <div class="card-actions">
+                <a class="btn btn-link" href="https://github.com/aminehmt/E-commerce" target="_blank" rel="noopener">Repo</a>
+                <a class="btn btn-link open-gallery" href="#" data-images="assets/ecommerce/capture-1.png,assets/ecommerce/capture-2.png,assets/ecommerce/capture-3.png">Captures</a>
+              </div>
+            </article>
+            <article class="card reveal">
+              <h3>Application mobile de Reconnaissance Faciale</h3>
+              <p>Une application mobile Flutter qui utilise la reconnaissance faciale pour l'authentification des utilisateurs.</p>
+              <ul class="highlights" aria-label="Fonctionnalités clés">
+                <li>Authentification par reconnaissance faciale</li>
+                <li>Inscription avec photo</li>
+                <li>Stockage sécurisé des données utilisateur</li>
+                <li>Interface utilisateur intuitive</li>
+              </ul>
+              <div class="card-actions">
+                <a class="btn btn-link" href="https://github.com/aminehmt/Reconnaissance-faciale-flutter" target="_blank" rel="noopener">Repo</a>
+                <a class="btn btn-link open-gallery" href="#" data-images="assets/mobile/capture-1.png,assets/mobile/capture-2.png,assets/mobile/capture-3.png">Captures</a>
+              </div>
+            </article>
+            <article class="card reveal">
+              <h3>Réseau social MEMO</h3>
+              <p>Application de réseau social minimaliste en PHP/MySQL.</p>
+              <ul class="highlights" aria-label="Fonctionnalités clés">
+                <li>Authentification: inscription, connexion, déconnexion</li>
+                <li>Profil: consultation, changement de photo de profil</li>
+                <li>Publications: posts, likes, commentaires</li>
+                <li>Recherche d’utilisateurs</li>
+                <li>Notifications basiques</li>
+                <li>Gestion des amis (ajout)</li>
+              </ul>
+              <div class="card-actions">
+                <a class="btn btn-link" href="https://github.com/aminehmt/MEMO-social-media" target="_blank" rel="noopener">Repo</a>
+                <a class="btn btn-link open-gallery" href="#" data-images="assets/reseau%20social/capture-1.png,assets/reseau%20social/capture-2.png,assets/reseau%20social/capture-3.png,assets/reseau%20social/capture-4.png,assets/reseau%20social/capture-5.png,assets/reseau%20social/capture-6.png">Captures</a>
+              </div>
+            </article>
+            <article class="card reveal">
+              <h3>Application de chiffrement et déchiffrement</h3>
+              <p>
+                Application Python (Tkinter) pour explorer et manipuler des algorithmes de cryptographie
+                classiques et modernes (César, Vigenère, AES, DES, RSA, ElGamal, signatures,
+                indices et analyses) via une interface graphique.
+              </p>
+              <div class="card-actions">
+                <a class="btn btn-link" href="https://github.com/aminehmt/Crypto" target="_blank" rel="noopener">Repo</a>
+              </div>
+            </article>
+            <article class="card reveal">
+              <h3>Lab Red Team / Blue Team : Détection et réponse avec Wazuh</h3>
+              <p>
+                Conception et réalisation d’un laboratoire d’attaque/défense pour simuler des intrusions et évaluer
+                les capacités de détection et de réponse d’un SIEM/EDR. Le lab inclut une machine attaquante (Kali Linux),
+                une cible vulnérable (Windows 7), et Wazuh + Suricata pour la collecte, corrélation et alerte.
+              </p>
+              <div class="card-actions">
+                <a class="btn btn-link" href="assets/rapport/rapport-2.pdf" target="_blank" rel="noopener">Rapport</a>
+                <a class="btn btn-link open-gallery" href="#" data-images="assets/labwazuh/capture-1.png,assets/labwazuh/capture-2.png,assets/labwazuh/capture-3.png">Captures</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Certifications -->
+      <section id="certifications" class="section alt">
+        <div class="container">
+          <h2 class="section-title">Certifications</h2>
+          <ul class="timeline">
+            <li class="reveal">
+              <div class="timeline-badge">septembre 2025</div>
+              <div class="timeline-card">
+                <h3>Cybersecurity Professional</h3>
+                <p>Google</p>
+                <div class="card-actions">
+                  <a class="btn btn-link" href="assets/certificat/certificat-3.pdf" target="_blank" rel="noopener">Aperçu</a>
+                </div>
+              </div>
+            </li>
+            <li class="reveal">
+              <div class="timeline-badge">septembre 2025</div>
+              <div class="timeline-card">
+                <h3>Security for SIEM</h3>
+                <p>Elastic</p>
+                <div class="card-actions">
+                  <a class="btn btn-link" href="assets/certificat/certificat-4.pdf" target="_blank" rel="noopener">Aperçu</a>
+                </div>
+              </div>
+            </li>
+            <li class="reveal">
+              <div class="timeline-badge">août 2025</div>
+              <div class="timeline-card">
+                <h3>Introduction to Cybersecurity</h3>
+                <p>Cisco</p>
+                <div class="card-actions">
+                  <a class="btn btn-link" href="assets/certificat/certificat-2.pdf" target="_blank" rel="noopener">Aperçu</a>
+                </div>
+              </div>
+            </li>
+            <li class="reveal">
+              <div class="timeline-badge">septembre 2024</div>
+              <div class="timeline-card">
+                <h3>Préparer votre carrière dans la cybersécurité</h3>
+                <p>Microsoft & LinkedIn</p>
+                <div class="card-actions">
+                  <a class="btn btn-link" href="assets/certificat/certificat-1.pdf" target="_blank" rel="noopener">Aperçu</a>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Internships -->
+      <section id="internships" class="section">
+        <div class="container">
+          <h2 class="section-title">Stages</h2>
+          <div class="cards">
+            <article class="card reveal">
+              <div class="badge-year">2025</div>
+              <h3>Stage Sécurité IT — Algérie Télécom</h3>
+              <p>
+                Stage en cybersécurité au sein de la Direction Sécurité IT d’Algérie Télécom. J’y ai renforcé
+                mes bases en sécurité informatique, exploré les menaces et moyens de protection, et mis en place
+                un laboratoire de virtualisation intégrant machines virtuelles, firewalls et configuration réseau.
+                Ce stage m’a également permis de découvrir des outils professionnels comme EVE-NG et d’approfondir
+                ma compréhension des architectures sécurisées.
+              </p>
+              <div class="card-actions">
+                <a class="btn btn-link" href="assets/attestation/attestation-1.pdf" target="_blank" rel="noopener">Attestation</a>
+                <a class="btn btn-link" href="assets/rapport/rapport-1.pdf" target="_blank" rel="noopener">Rapport</a>
+              </div>
+            </article>
+            <article class="card reveal">
+              <div class="badge-year">2025</div>
+              <h3>Stagiaire en Cybersécurité — Cybears</h3>
+              <p>
+                Stage en cybersécurité chez Cybears, avec immersion dans un environnement professionnel dédié à la
+                défense des systèmes d’information. J’y participe à l’analyse et la détection d’incidents de sécurité,
+                à l’utilisation d’outils SOC (SIEM, EDR, pare-feu) et à la mise en pratique de procédures opérationnelles
+                de cybersécurité.
+              </p>
+              <div class="card-actions">
+                <a class="btn btn-link" href="assets/attestation/attestation-2.pdf" target="_blank" rel="noopener">Attestation</a>
+                <a class="btn btn-link" href="assets/rapport/rapport-2.pdf" target="_blank" rel="noopener">Rapport</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CV -->
+      <section id="cv" class="section alt">
+        <div class="container">
+          <h2 class="section-title">CV</h2>
+          <p>Vous pouvez consulter mon CV ci-dessous.</p>
+          <div class="cv-actions">
+            <a class="btn btn-primary" href="assets/cv/CV-Amine.pdf" download="CV-Amine.pdf">Télécharger le CV (PDF)</a>
+            <a class="btn btn-secondary" href="assets/cv/CV-Amine.pdf" target="_blank" rel="noopener">Voir en ligne</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Links -->
+      <section id="links" class="section">
+        <div class="container">
+          <h2 class="section-title">Liens</h2>
+          <div class="link-grid">
+            <a class="link-tile" href="https://github.com/aminehmt" target="_blank" rel="noopener" aria-label="GitHub">
+              <span class="tile-emoji" aria-hidden="true">🐙</span>
+              <span>GitHub</span>
+            </a>
+            <a class="link-tile" href="https://tryhackme.com/p/amine.hmt" target="_blank" rel="noopener" aria-label="TryHackMe">
+              <span class="tile-emoji" aria-hidden="true">🧠</span>
+              <span>TryHackMe</span>
+            </a>
+            <a class="link-tile" href="https://www.linkedin.com/in/mohamed-amine-hamiti/" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <span class="tile-emoji" aria-hidden="true">💼</span>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="section alt">
+        <div class="container">
+          <h2 class="section-title">Contact</h2>
+          <div class="contact-grid">
+            <a class="contact-tile" href="mailto:amine.hmt5@gmail.com">
+              <span class="contact-icon" aria-hidden="true">✉️</span>
+              <span class="contact-text">
+                <strong>Email</strong>
+                <span>amine.hmt5@gmail.com</span>
+              </span>
+            </a>
+            <a class="contact-tile" href="tel:+213660992535">
+              <span class="contact-icon" aria-hidden="true">📞</span>
+              <span class="contact-text">
+                <strong>Téléphone</strong>
+                <span>+213 660 99 25 35</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Gallery Modal -->
+    <div class="gallery-modal" id="gallery-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Galerie de captures">
+      <div class="gallery-backdrop" data-dismiss="gallery"></div>
+      <div class="gallery-content" role="document">
+        <button class="gallery-close" aria-label="Fermer la galerie" data-dismiss="gallery">×</button>
+        <button class="gallery-nav prev" aria-label="Image précédente" data-gallery-prev>❮</button>
+        <img class="gallery-image" id="gallery-image" alt="Capture du site" />
+        <button class="gallery-nav next" aria-label="Image suivante" data-gallery-next>❯</button>
+        <div class="gallery-counter" id="gallery-counter" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> · Portfolio Mohamed Amine Hamiti</p>
+        <a href="#home" class="to-top" aria-label="Revenir en haut">⬆️</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
+
+
