@@ -48,6 +48,39 @@ document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
 const yearEl = document.getElementById('year');
 if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
+// CV download (force le téléchargement même quand l'attribut download est ignoré)
+const cvDownload = document.getElementById('cv-download');
+if (cvDownload) {
+  cvDownload.addEventListener('click', async (e) => {
+    e.preventDefault();
+    const url = cvDownload.getAttribute('href');
+    const filename = cvDownload.dataset.filename || 'CV-Amine.pdf';
+
+    try {
+      const response = await fetch(url);
+      if (!response.ok) throw new Error('fetch failed');
+      const blob = await response.blob();
+      const objectUrl = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = objectUrl;
+      link.download = filename;
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      URL.revokeObjectURL(objectUrl);
+    } catch {
+      const fallback = document.createElement('a');
+      fallback.href = url;
+      fallback.download = filename;
+      fallback.target = '_blank';
+      fallback.rel = 'noopener';
+      document.body.appendChild(fallback);
+      fallback.click();
+      fallback.remove();
+    }
+  });
+}
+
 // Prevent default submit (demo)
 const form = document.querySelector('.contact-form');
 if (form) {
